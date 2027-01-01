@@ -24,20 +24,20 @@
 <!--PROJECTS:START-->
 <table align="center">
   <tr>
-    <td><a href="https://github.com/1SAMAY/AI-City-of-My-Computer"><img src="assets/projects/card-0.svg" width="480" alt="AI-City-of-My-Computer" /></a></td>
-    <td><a href="https://github.com/1SAMAY/Mileage-Tracker"><img src="assets/projects/card-1.svg" width="480" alt="Mileage-Tracker" /></a></td>
+    <td><a href="https://github.com/1SAMAY/AURA"><img src="assets/projects/card-0.svg" width="480" alt="AURA" /></a></td>
+    <td><a href="https://github.com/1SAMAY/AI-City-of-My-Computer"><img src="assets/projects/card-1.svg" width="480" alt="AI-City-of-My-Computer" /></a></td>
   </tr>
   <tr>
-    <td><a href="https://github.com/1SAMAY/Lumora"><img src="assets/projects/card-2.svg" width="480" alt="Lumora" /></a></td>
-    <td><a href="https://github.com/1SAMAY/Samay-dev-portfolio"><img src="assets/projects/card-3.svg" width="480" alt="Samay-dev-portfolio" /></a></td>
+    <td><a href="https://github.com/1SAMAY/Mileage-Tracker"><img src="assets/projects/card-2.svg" width="480" alt="Mileage-Tracker" /></a></td>
+    <td><a href="https://github.com/1SAMAY/Lumora"><img src="assets/projects/card-3.svg" width="480" alt="Lumora" /></a></td>
   </tr>
   <tr>
-    <td><a href="https://github.com/1SAMAY/Mileage-Tracker-"><img src="assets/projects/card-4.svg" width="480" alt="Mileage-Tracker-" /></a></td>
-    <td><a href="https://github.com/1SAMAY/samay-profile"><img src="assets/projects/card-5.svg" width="480" alt="samay-profile" /></a></td>
+    <td><a href="https://github.com/1SAMAY/Samay-dev-portfolio"><img src="assets/projects/card-4.svg" width="480" alt="Samay-dev-portfolio" /></a></td>
+    <td><a href="https://github.com/1SAMAY/Mileage-Tracker-"><img src="assets/projects/card-5.svg" width="480" alt="Mileage-Tracker-" /></a></td>
   </tr>
   <tr>
-    <td><a href="https://github.com/1SAMAY/TwinSync-Audio"><img src="assets/projects/card-6.svg" width="480" alt="TwinSync-Audio" /></a></td>
-    <td><a href="https://github.com/1SAMAY/reliadle"><img src="assets/projects/card-7.svg" width="480" alt="reliadle" /></a></td>
+    <td><a href="https://github.com/1SAMAY/samay-profile"><img src="assets/projects/card-6.svg" width="480" alt="samay-profile" /></a></td>
+    <td><a href="https://github.com/1SAMAY/TwinSync-Audio"><img src="assets/projects/card-7.svg" width="480" alt="TwinSync-Audio" /></a></td>
   </tr>
 </table>
 <!--PROJECTS:END-->
